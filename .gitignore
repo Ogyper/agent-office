@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+data/
+offices/
+.env
+.superpowers/
+ui/node_modules/
+inbox/

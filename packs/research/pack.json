@@ -1,0 +1,110 @@
+{
+  "id": "research",
+  "title": "Research",
+  "description": "Find, analyze and write up information with sources.",
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "manager": true,
+      "names": [
+        "Mia",
+        "Michael",
+        "Maya",
+        "Marcus"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "manager",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#222",
+        "outfit": "#2f3e5c"
+      }
+    },
+    {
+      "id": "researcher",
+      "title": "Researcher",
+      "names": [
+        "Rhea",
+        "Rafael",
+        "Reyhan"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "analyst",
+        "factchecker"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2980b9"
+      }
+    },
+    {
+      "id": "analyst",
+      "title": "Analyst",
+      "names": [
+        "Alma",
+        "Aziz",
+        "Aylin"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "writer"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#16a085"
+      }
+    },
+    {
+      "id": "writer",
+      "title": "Writer",
+      "names": [
+        "Wren",
+        "Walter",
+        "Weda"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "factchecker"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#e67e22"
+      }
+    },
+    {
+      "id": "factchecker",
+      "title": "Fact checker",
+      "names": [
+        "Faye",
+        "Fikret",
+        "Feyza"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2e8b57"
+      }
+    }
+  ],
+  "shared_rooms": [
+    "lounge",
+    "meeting"
+  ]
+}

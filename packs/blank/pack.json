@@ -1,0 +1,28 @@
+{
+  "id": "blank",
+  "title": "Blank",
+  "description": "Start with only a manager and add your own roles.",
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "manager": true,
+      "names": [
+        "Mia",
+        "Michael",
+        "Maya",
+        "Marcus"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "manager",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#222",
+        "outfit": "#2f3e5c"
+      }
+    }
+  ],
+  "shared_rooms": []
+}

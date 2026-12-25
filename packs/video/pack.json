@@ -1,0 +1,130 @@
+{
+  "id": "video",
+  "title": "Video production",
+  "description": "Plan, edit and finish videos: scripts, cuts, motion graphics, sound.",
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "manager": true,
+      "names": [
+        "Mia",
+        "Michael",
+        "Maya",
+        "Marcus"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "manager",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#222",
+        "outfit": "#2f3e5c"
+      }
+    },
+    {
+      "id": "scriptwriter",
+      "title": "Scriptwriter",
+      "names": [
+        "Sam",
+        "Sofia",
+        "Selim"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "editor"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#6a5acd"
+      }
+    },
+    {
+      "id": "editor",
+      "title": "Editor",
+      "names": [
+        "Eli",
+        "Elif",
+        "Emre"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "motion",
+        "sound"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#c0392b"
+      }
+    },
+    {
+      "id": "motion",
+      "title": "Motion designer",
+      "names": [
+        "Max",
+        "Mina",
+        "Murat"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "editor"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#8e44ad"
+      }
+    },
+    {
+      "id": "sound",
+      "title": "Sound designer",
+      "names": [
+        "Sienna",
+        "Sven",
+        "Selma"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "editor"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#16a085"
+      }
+    },
+    {
+      "id": "reviewer",
+      "title": "Reviewer",
+      "names": [
+        "Olivia",
+        "Omar",
+        "Oscar"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2e8b57"
+      }
+    }
+  ],
+  "shared_rooms": [
+    "lounge",
+    "meeting"
+  ]
+}

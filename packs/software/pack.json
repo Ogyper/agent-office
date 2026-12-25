@@ -1,0 +1,133 @@
+{
+  "id": "software",
+  "title": "Software",
+  "description": "Build and ship software: code, design, review, testing, operations.",
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "manager": true,
+      "names": [
+        "Mia",
+        "Michael",
+        "Maya",
+        "Marcus"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "manager",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#222",
+        "outfit": "#2f3e5c"
+      }
+    },
+    {
+      "id": "developer",
+      "title": "Developer",
+      "names": [
+        "Ryan",
+        "Ravi",
+        "Rosa",
+        "Ruben"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "designer",
+        "qa"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#5b3fa0"
+      }
+    },
+    {
+      "id": "designer",
+      "title": "Designer",
+      "names": [
+        "Emma",
+        "Elena",
+        "Ethan",
+        "Esra"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "developer"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#d96b8a"
+      }
+    },
+    {
+      "id": "reviewer",
+      "title": "Reviewer",
+      "names": [
+        "Olivia",
+        "Omar",
+        "Oscar",
+        "Olga"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2e8b57"
+      }
+    },
+    {
+      "id": "qa",
+      "title": "QA tester",
+      "names": [
+        "Quinn",
+        "Qadir",
+        "Queenie"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "developer"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#c98a1b"
+      }
+    },
+    {
+      "id": "devops",
+      "title": "DevOps engineer",
+      "names": [
+        "Dana",
+        "Dario",
+        "Dilek"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "developer"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#3a7ca5"
+      }
+    }
+  ],
+  "shared_rooms": [
+    "lounge",
+    "meeting"
+  ]
+}

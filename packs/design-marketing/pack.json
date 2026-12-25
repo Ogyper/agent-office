@@ -1,0 +1,132 @@
+{
+  "id": "design-marketing",
+  "title": "Design and marketing",
+  "description": "Brand, content and growth: design, copy, search and social.",
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "manager": true,
+      "names": [
+        "Mia",
+        "Michael",
+        "Maya",
+        "Marcus"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "manager",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#222",
+        "outfit": "#2f3e5c"
+      }
+    },
+    {
+      "id": "designer",
+      "title": "Designer",
+      "names": [
+        "Emma",
+        "Elena",
+        "Ethan"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "copywriter",
+        "social"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#d96b8a"
+      }
+    },
+    {
+      "id": "copywriter",
+      "title": "Copywriter",
+      "names": [
+        "Cora",
+        "Carlos",
+        "Cem"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": true,
+      "handoff_to": [
+        "designer",
+        "seo"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#e67e22"
+      }
+    },
+    {
+      "id": "seo",
+      "title": "SEO analyst",
+      "names": [
+        "Sage",
+        "Sercan",
+        "Selin"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "copywriter"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2980b9"
+      }
+    },
+    {
+      "id": "social",
+      "title": "Social media manager",
+      "names": [
+        "Skye",
+        "Serkan",
+        "Su"
+      ],
+      "model": "sonnet",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [
+        "designer",
+        "copywriter"
+      ],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#e84393"
+      }
+    },
+    {
+      "id": "reviewer",
+      "title": "Reviewer",
+      "names": [
+        "Olivia",
+        "Omar",
+        "Oscar"
+      ],
+      "model": "opus",
+      "effort": "medium",
+      "room_theme": "work",
+      "review_after": false,
+      "handoff_to": [],
+      "look": {
+        "hair": "#4a3728",
+        "outfit": "#2e8b57"
+      }
+    }
+  ],
+  "shared_rooms": [
+    "lounge",
+    "meeting"
+  ]
+}
